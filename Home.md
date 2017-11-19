@@ -1,0 +1,1 @@
+An SQL Server data tools project with a Jenkinsfile that illustrates a multi-branch pipeline using SQL Server deployed to a Linux contain ( mssql-server-linux:2017-latest) with a tSQLt test, the results of which are visualized in the Jenkins console using the JUnit plugin.
